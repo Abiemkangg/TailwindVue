@@ -6,22 +6,21 @@
     <section
       class="bg-cover bg-center h-[60vh] flex items-center justify-center"
       style="
-        background-image: url('https://media.istockphoto.com/id/1829241109/id/foto/menikmati-makan-siang-bersama.jpg?s=612x612&w=0&k=20&c=5ECJHqAwwqba75m_yGbftARStm_xGfPWVIqw3TBt3g8=');
+        background-image: url('https://tse4.mm.bing.net/th/id/OIP.FvRXZwkpco7DphQSiQuV_AHaD0?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3');
       "
     >
       <h1 class="text-5xl font-bold text-white drop-shadow-lg">
-        Pawon – Dapur Tradisional Jawa
+        FrozenFresh 
       </h1>
     </section>
 
     <!-- OVERVIEW -->
     <section class="container mx-auto py-16 px-6">
-      <h2 class="text-3xl font-bold mb-6 text-amber-900">Overview</h2>
+      <h2 class="text-3xl font-bold mb-6 text-blue-900">Overview</h2>
       <p class="text-lg text-gray-700 leading-relaxed">
-        Pawon adalah dapur tradisional masyarakat Jawa yang digunakan sejak
-        zaman dahulu. Biasanya terdiri dari tungku tanah liat, gentong air, dan
-        berbagai peralatan masak tradisional. Website ini dibuat sebagai media
-        informasi mengenai sejarah dan budaya Pawon.
+        FrozenFresh adalah importir makanan beku yang mengkhususkan dari dalam
+        negeri. Kami menyediakan berbagai pilihan makanan beku berkualitas tinggi
+        yang siap untuk dinikmati kapan saja. Misi kami adalah memberikan kemudahan.
       </p>
     </section>
 
